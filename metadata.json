@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Vibe - AI Music Visualizer",
+  "description": "A Spotify-like music player featuring real-time audio visualization and an AI-powered music assistant using Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
